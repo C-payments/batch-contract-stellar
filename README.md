@@ -157,10 +157,12 @@ Contract [`CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`](https://st
 | Payer | [`GA6PNWNR3SB3SE36PIQUCGEJJFYBEYOZRTT2U6DSCWTTFOPZBV44IOVQ`](https://stellar.expert/explorer/testnet/account/GA6PNWNR3SB3SE36PIQUCGEJJFYBEYOZRTT2U6DSCWTTFOPZBV44IOVQ) |
 | `max_batch_size` | 25 |
 
-The contract replaces `CA4ZE5DVT7MBG3P6TOSK3SJJNJAKFMGW2A5XSQCSOEM5XBIT5ZTTL3AD`,
-deployed on 2026-11-06 from a macOS build of the same source (wasm
-`e8135240…`), so that the testnet wasm is the one CI builds. The earlier log is
-in this README at commit `552b14c`.
+> Earlier deployment cited in the SCF #46 application:
+> [`CA4ZE5DVT7MBG3P6TOSK3SJJNJAKFMGW2A5XSQCSOEM5XBIT5ZTTL3AD`](https://stellar.expert/explorer/testnet/contract/CA4ZE5DVT7MBG3P6TOSK3SJJNJAKFMGW2A5XSQCSOEM5XBIT5ZTTL3AD),
+> same source, macOS build (wasm `e8135240…`), deployed on 2026-11-06. It was
+> replaced so that the testnet wasm is the one CI builds. Its full transaction
+> log is in this README at commit
+> [`552b14c`](https://github.com/C-payments/batch-contract-stellar/blob/552b14c/README.md#testnet-deployment).
 
 | Step | Result | Transaction |
 |---|---|---|
